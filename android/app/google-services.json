@@ -1,0 +1,118 @@
+{
+  "project_info": {
+    "project_number": "27525477486",
+    "project_id": "orderly-app-c56e3",
+    "storage_bucket": "orderly-app-c56e3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:27525477486:android:fa3c1ad53eb75a5c12627f",
+        "android_client_info": {
+          "package_name": "com.example.Luqma"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "27525477486-re98shqlqdrd19v0i1ub93j1uf4viic1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzGloDPJRCiYfEulkbdrVyp2JWMkTlnaA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "27525477486-re98shqlqdrd19v0i1ub93j1uf4viic1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "27525477486-185j74bpvu204gt37jfovn2hg5f4984a.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.Luqma"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:27525477486:android:f2e07364e492d11412627f",
+        "android_client_info": {
+          "package_name": "com.example.luqma"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "27525477486-re98shqlqdrd19v0i1ub93j1uf4viic1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzGloDPJRCiYfEulkbdrVyp2JWMkTlnaA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "27525477486-re98shqlqdrd19v0i1ub93j1uf4viic1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "27525477486-185j74bpvu204gt37jfovn2hg5f4984a.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.Luqma"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:27525477486:android:78f4d57fef463c8412627f",
+        "android_client_info": {
+          "package_name": "com.example.orderly_admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "27525477486-re98shqlqdrd19v0i1ub93j1uf4viic1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzGloDPJRCiYfEulkbdrVyp2JWMkTlnaA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "27525477486-re98shqlqdrd19v0i1ub93j1uf4viic1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "27525477486-185j74bpvu204gt37jfovn2hg5f4984a.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.Luqma"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
