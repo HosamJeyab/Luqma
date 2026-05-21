@@ -1,6 +1,7 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:luqma/core/const/app_const.dart';
 import 'package:luqma/core/widgets/bottom_nav_bar.dart';
 import 'package:luqma/firebase_options.dart';
@@ -29,6 +30,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  await dotenv.load(fileName: ".env");
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
   await Supabase.initialize(url: AppConst.subaURL, anonKey: AppConst.subaKey);
   await EasyLocalization.ensureInitialized();

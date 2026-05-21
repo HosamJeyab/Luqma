@@ -29,6 +29,7 @@ dependencies:
   connectivity_plus: ^7.1.0
   flutter_launcher_icons: ^0.14.4
   easy_localization: ^3.0.8
+  flutter_dotenv: ^6.0.1
 
 dev_dependencies:
   flutter_test:
@@ -48,6 +49,7 @@ flutter:
   assets:
     - assets/images/
     - assets/translations/
+    - .env
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
