@@ -12,6 +12,10 @@
 .swiftpm/
 migrate_working_dir/
 
+# Custom Env Files (حماية المفاتيح السرية)
+.env
+*.env
+
 # IntelliJ related
 *.iml
 *.ipr
